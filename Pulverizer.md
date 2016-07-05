@@ -1,4 +1,4 @@
-**Note: Features in *italics* on this page have not been implemented yet**
+**Note: Features in *italics* on this page have not been implemented yet.**
 
 The GeneriTech pulverizer is a machine that crushes ores and ingots into dust, as well as various blocks into more crushed forms.
 

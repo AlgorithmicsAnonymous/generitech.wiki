@@ -1,4 +1,4 @@
-**Note: Features in *italics* on this page have not been implemented yet**
+**Note: Features in *italics* on this page have not been implemented yet.**
 
 The GeneriTech powered furnace is a machine that smelts and cooks items, using power to operate.
 
